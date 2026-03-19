@@ -1,7 +1,8 @@
 # ProductManagementMVC
 # ProductManagementMVC
 
-This project is an ASP.NET Core MVC application designed to manage a list of products. It allows users to create, read, update, and delete products (CRUD operations) without using a database or JSON files. Instead, the data is stored in a static list within the controller. The application features basic validation and user interactions are handled using JavaScript.
+ProductManagementMVC is a simple ASP.NET Core MVC application that demonstrates how to perform basic CRUD (Create, Read, Update, Delete) operations for managing products.
+This project is designed for learning purposes and does not use a database or external storage. Instead, it stores data in a static in-memory list within the controller.
 
 ## Features
 
